@@ -1,0 +1,6 @@
+{
+  "name": "QUICK NOTE – SMART NOTE MANAGER",
+  "description": "Your thoughts, organized. A smart note manager with instant search, categories, color-coded cards, light and dark themes, and persistent SQLite storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
